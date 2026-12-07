@@ -3,6 +3,7 @@
 ![Concept illustration of variable-width expert routing](cover.jpg)
 
 *A research proposal about routing to fixed-width experts of different sizes.*
+
 https://music.youtube.com/watch?v=OwIHFkCbHec&si=7QgSjfnZUpZW9LtL&drli=1
 
 **Status: design and benchmark plan.** No trained model, latency result, or efficiency gain is claimed.
